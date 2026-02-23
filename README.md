@@ -11,8 +11,7 @@
 - 🎓 BS Software Engineering @ COMSATS University Islamabad, Sahiwal  
 - 🚀 Passionate about Web Development, Backend, and System Programming  
 - 📚 Currently improving: JavaScript, React, Databases, OOP  
-- 🔍 Open to Internships & Remote Work  
-- 🎤 Runs two YouTube channels (Horror Stories + Lofi Songs)  
+- 🔍 Open to Internships & Remote Work   
 - 📩 Email: **ahmedfaraz4646@gmail.com**  
 - 📱 Phone: **03059247939**
 
@@ -68,17 +67,6 @@ Full implementations: arrays, linked lists, stacks, queues, trees.
 
 ---
 
-## 🎧 My YouTube Channels
-
-### 🔥 Horror Stories  
-📌 https://youtube.com/@your-horror-channel
-
-### 🎵 Lofi Songs  
-📌 https://youtube.com/@your-lofi-channel
-
-*(Send me real links, I will add them.)*
-
----
 
 ## 🤝 Connect With Me
 
